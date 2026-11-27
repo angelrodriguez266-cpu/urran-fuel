@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="URRAN FUEL — Suplementación deportiva de alto rendimiento. Proteína Whey, Pre-Entreno, Creatina Micronizada y Multivitamínicos diseñados para atletas.">
+    <title>URRAN FUEL | Rinde Más, Muévete Mejor</title>
+
+    <link rel="shortcut icon" href="Images2/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style2.css">
+</head>
+
+<body>
+    <!-- Barra de progreso de lectura -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Navegación Principal Fija -->
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a href="#inicio" class="brand" aria-label="URRAN FUEL Inicio">
+                <img class="logo-img" src="Images2/Logo urran.png" alt="URRAN FUEL">
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#productos" class="nav-link">Productos</a></li>
+                <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                <li><a href="#stack-builder" class="nav-link">Tu Stack</a></li>
+                <li><a href="#comunidad" class="nav-link">Comunidad</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button type="button" class="cart-btn" id="cartToggle" aria-label="Abrir carrito de compras">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-label">Mi Stack</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO PRINCIPAL -->
+        <section class="hero" id="inicio">
+            <div class="hero-media">
+                <img src="Images2/pexels-823sl-371049.jpg" alt="Atleta entrenando con barra olímpica" class="hero-bg-img" id="heroBgImg">
+                <video class="hero-bg-video" id="heroBgVideo" muted loop playsinline preload="metadata" poster="Images2/pexels-823sl-371049.jpg">
+                    <source src="Images2/4745803-uhd_3840_2160_25fps.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="hero-glow hero-glow--1"></div>
+                <div class="hero-glow hero-glow--2"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <div class="eyebrow-pill">
+                        <span class="pulse-dot"></span>
+                        NUTRICIÓN DEPORTIVA DE GRADO ELITE
+                    </div>
+
+                    <h1 class="hero-title">
+                        RINDE MÁS.<br>
+                        <span class="text-accent">MUÉVETE MEJOR.</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Fórmulas de máxima pureza diseñadas para potenciar tu fuerza explosiva, acelerar tu recuperación muscular y mantener un enfoque implacable en cada repetición.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#productos" class="btn btn-neon">
+                            <span>Descubrir Suplementos</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#stack-builder" class="btn btn-outline">
+                            <span>Armar mi Stack Ideal</span>
+                        </a>
+                        <button type="button" class="video-mode-btn" id="heroMediaToggle" title="Alternar fondo en movimiento">
+                            <span class="video-icon" id="heroMediaIcon">▶</span>
+                            <span id="heroMediaText">Modo Acción 4K</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="15000" data-prefix="+" data-suffix="">+15,000</span>
+                            <span class="stat-label">Atletas Activos</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="99.9" data-decimals="1" data-suffix="%">99.9%</span>
+                            <span class="stat-label">Pureza Certificada</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="4.9" data-decimals="1" data-suffix="★">4.9★</span>
+                            <span class="stat-label">Valoración Media</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-showcase reveal reveal-delay-1">
+                    <div class="hero-bottle-stage" id="heroStage">
+                        <div class="stage-ring"></div>
+                        <img src="Images2/Proteina.png" alt="URRAN FUEL Whey Protein" class="hero-bottle hero-bottle--main">
+                        <img src="Images2/Pre entreno.png" alt="URRAN FUEL Pre-Workout" class="hero-bottle hero-bottle--secondary">
+
+                        <div class="floating-badge floating-badge--top">
+                            <span class="badge-icon">⚡</span>
+                            <div>
+                                <strong>Energía Limpia</strong>
+                                <small>Sin ansiedad ni crash</small>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge floating-badge--bottom">
+                            <span class="badge-icon">💪</span>
+                            <div>
+                                <strong>25g Whey + 5.5g BCAAs</strong>
+                                <small>Síntesis proteica superior</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CINTA DINÁMICA INFINITA -->
+        <div class="marquee-banner" aria-hidden="true">
+            <div class="marquee-track">
+                <span>⚡ CERO RELLENOS ARTIFICIALES</span>
+                <span>•</span>
+                <span>🔬 PUREZA PROBADA EN LABORATORIO</span>
+                <span>•</span>
+                <span>🔥 MÁXIMA BIODISPONIBILIDAD</span>
+                <span>•</span>
+                <span>💪 SÍNTESIS MUSCULAR ACELERADA</span>
+                <span>•</span>
+                <span>🚀 ENVÍO GRATIS EN PEDIDOS +$200.000</span>
+                <span>•</span>
+                <span>⚡ CERO RELLENOS ARTIFICIALES</span>
+                <span>•</span>
+                <span>🔬 PUREZA PROBADA EN LABORATORIO</span>
+                <span>•</span>
+                <span>🔥 MÁXIMA BIODISPONIBILIDAD</span>
+                <span>•</span>
+                <span>💪 SÍNTESIS MUSCULAR ACELERADA</span>
+                <span>•</span>
+                <span>🚀 ENVÍO GRATIS EN PEDIDOS +$200.000</span>
+                <span>•</span>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="productos-section" id="productos">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">CATÁLOGO OFICIAL</span>
+                    <h2 class="section-title">ARSENAL DE <span class="text-accent">SUPLEMENTOS</span></h2>
+                    <p class="section-desc">Cada bote URRAN FUEL combina ingredientes clínicamente dosificados para llevar tu cuerpo al siguiente nivel.</p>
+                </div>
+
+                <!-- Filtros intuitivos -->
+                <div class="filter-bar reveal" role="tablist" aria-label="Filtrar suplementos por objetivo">
+                    <button type="button" class="filter-chip active" data-filter="todos">Todos (4)</button>
+                    <button type="button" class="filter-chip" data-filter="fuerza">Fuerza & Masa</button>
+                    <button type="button" class="filter-chip" data-filter="energia">Energía & Enfoque</button>
+                    <button type="button" class="filter-chip" data-filter="salud">Salud & Recuperación</button>
+                </div>
+
+                <!-- Grid de 4 Productos Reales -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Producto 1: Proteína -->
+                    <article class="product-card tilt-card reveal" data-category="fuerza" data-product-id="whey">
+                        <div class="card-badges">
+                            <span class="badge-tag badge-tag--hot">Más Vendido</span>
+                            <button type="button" class="quick-view-btn" data-quick-view="whey" title="Ver ficha nutricional">
+                                Ficha +
+                            </button>
+                        </div>
+
+                        <div class="product-visual" data-quick-view="whey">
+                            <div class="product-halo"></div>
+                            <img class="product-img" src="Images2/Proteina.png" alt="Whey Protein URRAN FUEL - 2LB">
+                        </div>
+
+                        <div class="product-body">
+                            <span class="product-category">Construcción Muscular • 2 LB</span>
+                            <h3 class="product-name">Whey Protein</h3>
+                            <p class="product-summary">Proteína de suero ultra filtrada de rápida absorción para máxima recuperación y desarrollo magro.</p>
+
+                            <div class="macro-pills">
+                                <span><strong>25g</strong> Proteína</span>
+                                <span><strong>5.5g</strong> BCAAs</span>
+                                <span><strong>Low</strong> Sugar</span>
+                            </div>
+
+                            <div class="flavor-row">
+                                <label for="flavor-whey">Sabor:</label>
+                                <select id="flavor-whey" class="flavor-select">
+                                    <option value="Chocolate Suizo">Chocolate Suizo</option>
+                                    <option value="Vainilla Gourmet">Vainilla Gourmet</option>
+                                    <option value="Cookies & Cream">Cookies & Cream</option>
+                                </select>
+                            </div>
+
+                            <div class="product-footer">
+                                <div class="price-block">
+                                    <span class="price-old">$169.900</span>
+                                    <span class="price-current">$149.900</span>
+                                </div>
+                                <button type="button" class="btn-add-cart" data-add-id="whey">
+                                    <span>Agregar</span>
+                                    <span class="plus-sign">+</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Producto 2: Pre-Entreno (Corregido imagen y nombre real) -->
+                    <article class="product-card tilt-card reveal reveal-delay-1" data-category="energia" data-product-id="preworkout">
+                        <div class="card-badges">
+                            <span class="badge-tag badge-tag--energy">Foco Extremo</span>
+                            <button type="button" class="quick-view-btn" data-quick-view="preworkout" title="Ver ficha nutricional">
+                                Ficha +
+                            </button>
+                        </div>
+
+                        <div class="product-visual" data-quick-view="preworkout">
+                            <div class="product-halo"></div>
+                            <img class="product-img" src="Images2/Pre entreno.png" alt="Pre-Workout URRAN FUEL">
+                        </div>
+
+                        <div class="product-body">
+                            <span class="product-category">Energía & Bombeo • 30 Serv</span>
+                            <h3 class="product-name">Pre-Workout</h3>
+                            <p class="product-summary">Potencia explosiva, vasodilatación muscular y claridad mental sostenida sin sensación de bajón.</p>
+
+                            <div class="macro-pills">
+                                <span><strong>500mg</strong> Matrix</span>
+                                <span><strong>3.5g</strong> Beta-Alanina</span>
+                                <span><strong>5g</strong> Citrulina</span>
+                            </div>
+
+                            <div class="flavor-row">
+                                <label for="flavor-pre">Sabor:</label>
+                                <select id="flavor-pre" class="flavor-select">
+                                    <option value="Fruit Punch">Fruit Punch</option>
+                                    <option value="Sandía Ácida">Sandía Ácida</option>
+                                    <option value="Blue Raspberry">Blue Raspberry</option>
+                                </select>
+                            </div>
+
+                            <div class="product-footer">
+                                <div class="price-block">
+                                    <span class="price-old">$134.900</span>
+                                    <span class="price-current">$119.900</span>
+                                </div>
+                                <button type="button" class="btn-add-cart" data-add-id="preworkout">
+                                    <span>Agregar</span>
+                                    <span class="plus-sign">+</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Producto 3: Creatina Micronizada -->
+                    <article class="product-card tilt-card reveal reveal-delay-2" data-category="fuerza" data-product-id="creatina">
+                        <div class="card-badges">
+                            <span class="badge-tag badge-tag--pure">100% Pura</span>
+                            <button type="button" class="quick-view-btn" data-quick-view="creatina" title="Ver ficha nutricional">
+                                Ficha +
+                            </button>
+                        </div>
+
+                        <div class="product-visual" data-quick-view="creatina">
+                            <div class="product-halo"></div>
+                            <img class="product-img" src="Images2/Creatina.png" alt="Creatina Micronizada URRAN FUEL - 300g">
+                        </div>
+
+                        <div class="product-body">
+                            <span class="product-category">Fuerza & Potencia ATP • 100 Serv</span>
+                            <h3 class="product-name">Creatina Micronizada</h3>
+                            <p class="product-summary">Monohidrato de creatina micronizada malla 200 para disolución instantánea y récords de fuerza.</p>
+
+                            <div class="macro-pills">
+                                <span><strong>5000mg</strong> Dosis</span>
+                                <span><strong>100</strong> Servicios</span>
+                                <span><strong>300g</strong> Neto</span>
+                            </div>
+
+                            <div class="flavor-row">
+                                <label for="flavor-creatina">Versión:</label>
+                                <select id="flavor-creatina" class="flavor-select">
+                                    <option value="Sin Sabor (Unflavored)">Sin Sabor (100% Pura)</option>
+                                    <option value="Citrus Burst">Citrus Burst</option>
+                                </select>
+                            </div>
+
+                            <div class="product-footer">
+                                <div class="price-block">
+                                    <span class="price-old">$114.900</span>
+                                    <span class="price-current">$99.900</span>
+                                </div>
+                                <button type="button" class="btn-add-cart" data-add-id="creatina">
+                                    <span>Agregar</span>
+                                    <span class="plus-sign">+</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Producto 4: Multivitamínico -->
+                    <article class="product-card tilt-card reveal reveal-delay-3" data-category="salud" data-product-id="vitamina">
+                        <div class="card-badges">
+                            <span class="badge-tag">Uso Diario</span>
+                            <button type="button" class="quick-view-btn" data-quick-view="vitamina" title="Ver ficha nutricional">
+                                Ficha +
+                            </button>
+                        </div>
+
+                        <div class="product-visual" data-quick-view="vitamina">
+                            <div class="product-halo"></div>
+                            <img class="product-img" src="Images2/Vitamina.png" alt="Sports Multivitamin URRAN FUEL - 90 Cápsulas">
+                        </div>
+
+                        <div class="product-body">
+                            <span class="product-category">Inmunidad & Vitalidad • 90 Caps</span>
+                            <h3 class="product-name">Sports Vitamins</h3>
+                            <p class="product-summary">Complejo avanzado de micronutrientes esenciales para combatir la fatiga y blindar tu sistema inmune.</p>
+
+                            <div class="macro-pills">
+                                <span><strong>25</strong> Micros</span>
+                                <span><strong>90</strong> Cápsulas</span>
+                                <span><strong>Full</strong> Spectrum</span>
+                            </div>
+
+                            <div class="flavor-row">
+                                <label for="flavor-vitamina">Formato:</label>
+                                <select id="flavor-vitamina" class="flavor-select">
+                                    <option value="90 Cápsulas Rápida Absorción">90 Cápsulas Soft-Release</option>
+                                </select>
+                            </div>
+
+                            <div class="product-footer">
+                                <div class="price-block">
+                                    <span class="price-old">$84.900</span>
+                                    <span class="price-current">$69.900</span>
+                                </div>
+                                <button type="button" class="btn-add-cart" data-add-id="vitamina">
+                                    <span>Agregar</span>
+                                    <span class="plus-sign">+</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN BENEFICIOS + SPOTLIGHT CREATINA + VIDEO -->
+        <section class="beneficios-section" id="beneficios">
+            <div class="container">
+                <div class="section-header section-header--light reveal">
+                    <span class="section-tag section-tag--dark">CIENCIA Y RENDIMIENTO</span>
+                    <h2 class="section-title text-dark">¿POR QUÉ ELEGIR <span class="text-accent-dark">URRAN FUEL</span>?</h2>
+                    <p class="section-desc text-muted-dark">No vendemos promesas vacías: diseñamos nutrición transparente que tu cuerpo absorbe y convierte en resultados medibles.</p>
+                </div>
+
+                <!-- 4 Pilares de Beneficios -->
+                <div class="benefits-grid">
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>Energía Sin Bajones</h3>
+                        <p>Estimulantes balanceados con aminoácidos nootrópicos para enfoque intenso sin taquicardia ni fatiga post-entreno.</p>
+                    </div>
+                    <div class="benefit-card reveal reveal-delay-1">
+                        <div class="benefit-icon">🧬</div>
+                        <h3>Micronización Superior</h3>
+                        <p>Partículas ultrafinas que se mezclan al instante sin grumos y garantizan digestión ligera sin pesadez estomacal.</p>
+                    </div>
+                    <div class="benefit-card reveal reveal-delay-2">
+                        <div class="benefit-icon">🛡️</div>
+                        <h3>100% Etiqueta Transparente</h3>
+                        <p>Sin mezclas propietarias ocultas ni azúcares añadidos innecesarios. Sabes exactamente cada miligramo que consumes.</p>
+                    </div>
+                    <div class="benefit-card reveal reveal-delay-3">
+                        <div class="benefit-icon">🏆</div>
+                        <h3>Recuperación Acelerada</h3>
+                        <p>Perfil completo de aminoácidos y electrolitos que reducen el daño muscular y te preparan para la siguiente sesión.</p>
+                    </div>
+                </div>
+
+                <!-- Spotlight Destacado: Creatina Micronizada -->
+                <div class="spotlight-box reveal">
+                    <div class="spotlight-visual">
+                        <div class="spotlight-circle"></div>
+                        <img src="Images2/Creatina.png" alt="Creatina Micronizada URRAN FUEL" class="spotlight-img">
+                        <span class="spotlight-floating-pill">🔬 Grado Farmacéutico • 100 Servings</span>
+                    </div>
+
+                    <div class="spotlight-info">
+                        <span class="spotlight-eyebrow">FÓRMULA ESTRELLA DEL MES</span>
+                        <h3 class="spotlight-title">Creatina Micronizada</h3>
+
+                        <div class="spotlight-tabs" role="tablist">
+                            <button type="button" class="spot-tab active" data-spot-tab="rendimiento">Rendimiento</button>
+                            <button type="button" class="spot-tab" data-spot-tab="uso">Modo de Uso</button>
+                            <button type="button" class="spot-tab" data-spot-tab="pureza">Pureza Lab</button>
+                        </div>
+
+                        <div class="spot-panel active" id="spot-rendimiento">
+                            <p>Potencia tu rendimiento físico con una creatina monohidrato micronizada de alta pureza diseñada para elevar tus reservas de ATP, mejorar la fuerza máxima y acelerar la regeneración entre series pesadas.</p>
+                        </div>
+                        <div class="spot-panel" id="spot-uso">
+                            <p>Mezcla <strong>1 scoop (5g)</strong> diario en 250 ml de agua o junto a tu batido de Whey Protein. Funciona por saturación muscular: tómala todos los días, entrenes o descanses.</p>
+                        </div>
+                        <div class="spot-panel" id="spot-pureza">
+                            <p>Filtrada a malla 200 para una absorción celular óptima. Libre de gluten, cero calorías, cero rellenos y apta para cualquier disciplina de fuerza o resistencia.</p>
+                        </div>
+
+                        <div class="progress-metrics" id="progressMetrics">
+                            <div class="metric-row">
+                                <div class="metric-labels">
+                                    <span>Fuerza Explosiva & Potencia</span>
+                                    <strong>+96%</strong>
+                                </div>
+                                <div class="metric-bar"><span data-width="96%"></span></div>
+                            </div>
+                            <div class="metric-row">
+                                <div class="metric-labels">
+                                    <span>Regeneración de ATP entre Series</span>
+                                    <strong>+98%</strong>
+                                </div>
+                                <div class="metric-bar"><span data-width="98%"></span></div>
+                            </div>
+                            <div class="metric-row">
+                                <div class="metric-labels">
+                                    <span>Disolución & Digestibilidad</span>
+                                    <strong>100%</strong>
+                                </div>
+                                <div class="metric-bar"><span data-width="100%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="spotlight-actions">
+                            <button type="button" class="btn btn-dark-neon" data-add-id="creatina">
+                                Agregar Creatina — $99.900
+                            </button>
+                            <button type="button" class="btn btn-ghost-dark" data-quick-view="creatina">
+                                Ver Tabla Nutricional
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banner de Video en Acción -->
+                <div class="action-video-card reveal">
+                    <video id="promoVideo" class="action-video-el" autoplay muted loop playsinline poster="Images2/pexels-823sl-371049.jpg">
+                        <source src="Images2/4745803-uhd_3840_2160_25fps.mp4" type="video/mp4">
+                    </video>
+                    <div class="action-video-overlay">
+                        <div class="action-video-content">
+                            <span class="eyebrow-pill">MENTALIDAD URRAN FUEL</span>
+                            <h3>EL TRABAJO DURO PONE EL ESTÍMULO.<br><span class="text-accent">NOSOTROS PONEMOS EL COMBUSTIBLE.</span></h3>
+                            <p>Diseñado para levantadores, crossfitters, corredores y atletas híbridos que no aceptan límites.</p>
+                        </div>
+                        <button type="button" class="video-play-toggle" id="promoVideoBtn" aria-label="Pausar o reproducir video">
+                            ❚❚ Pausar Video
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECOMENDADOR INTERACTIVO DE STACK -->
+        <section class="stack-section" id="stack-builder">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">ASISTENTE INTELIGENTE</span>
+                    <h2 class="section-title">ARMA TU <span class="text-accent">STACK IDEAL</span> EN 10 SEGUNDOS</h2>
+                    <p class="section-desc">Selecciona tu meta actual y descubre la combinación exacta de suplementos URRAN FUEL con <strong>15% de descuento automático</strong> en pack.</p>
+                </div>
+
+                <div class="stack-Grid reveal">
+                    <div class="stack-controls">
+                        <div class="control-step">
+                            <span class="step-num">01</span>
+                            <h4>¿Cuál es tu objetivo principal?</h4>
+                            <div class="goal-options" id="goalOptions">
+                                <button type="button" class="goal-btn active" data-goal="masa">
+                                    <span class="goal-emoji">💪</span>
+                                    <div>
+                                        <strong>Masa Muscular & Fuerza</strong>
+                                        <small>Hipertrofia y levantamientos pesados</small>
+                                    </div>
+                                </button>
+                                <button type="button" class="goal-btn" data-goal="energia">
+                                    <span class="goal-emoji">⚡</span>
+                                    <div>
+                                        <strong>Energía & Récords Personales</strong>
+                                        <small>Sesiones intensas, CrossFit y potencia</small>
+                                    </div>
+                                </button>
+                                <button type="button" class="goal-btn" data-goal="integral">
+                                    <span class="goal-emoji">🔥</span>
+                                    <div>
+                                        <strong>Rendimiento Total Pro</strong>
+                                        <small>Cobertura completa 24/7 para atletas</small>
+                                    </div>
+                                </button>
+                                <button type="button" class="goal-btn" data-goal="bienestar">
+                                    <span class="goal-emoji">🛡️</span>
+                                    <div>
+                                        <strong>Definición, Salud & Vitalidad</strong>
+                                        <small>Recuperación limpia y energía diaria</small>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="control-step">
+                            <span class="step-num">02</span>
+                            <h4>Frecuencia de entrenamiento semanal</h4>
+                            <div class="freq-pills" id="freqOptions">
+                                <button type="button" class="freq-btn" data-freq="ligero">2 - 3 días / sem</button>
+                                <button type="button" class="freq-btn active" data-freq="intenso">4 - 5 días / sem</button>
+                                <button type="button" class="freq-btn" data-freq="elite">6+ días (Atleta)</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stack-result-card" id="stackResultCard">
+                        <!-- Renderizado dinámicamente por JS con estado inicial listo -->
+                        <div class="stack-result-header">
+                            <span class="stack-discount-badge">AHORRAS 15% EN PACK</span>
+                            <h3 id="stackTitle">Pack Hipertrofia & Fuerza Pura</h3>
+                            <p id="stackDesc">La dupla científicamente más respaldada para construir músculo magro y romper estancamientos de fuerza.</p>
+                        </div>
+
+                        <div class="stack-items-preview" id="stackItemsPreview"></div>
+
+                        <div class="stack-protocol" id="stackProtocol"></div>
+
+                        <div class="stack-pricing-bar">
+                            <div>
+                                <span class="stack-old-price" id="stackOldPrice">$249.800</span>
+                                <strong class="stack-final-price" id="stackFinalPrice">$212.330</strong>
+                                <small class="stack-free-ship">✓ Incluye Envío Gratis</small>
+                            </div>
+                            <button type="button" class="btn btn-neon" id="addStackBtn">
+                                Agregar Pack al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMUNIDAD Y TESTIMONIOS -->
+        <section class="comunidad-section" id="comunidad">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">RESULTADOS REALES</span>
+                    <h2 class="section-title">LA COMUNIDAD <span class="text-accent">URRAN FUEL</span></h2>
+                    <p class="section-desc">Más de 15,000 deportistas en toda Colombia confían su entrenamiento diario a nuestras fórmulas.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-top">
+                            <div class="stars" aria-label="5 de 5 estrellas">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="verified-pill">✓ Compra Verificada • Whey Protein</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            “Desde que empecé a usar la proteína de <strong>URRAN FUEL</strong> he notado una recuperación mucho más rápida después de mis entrenamientos intensos. La textura es excelente y no cae pesada. Se volvió parte esencial de mi rutina diaria.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">CR</div>
+                            <div>
+                                <strong>Camila R., 24 años</strong>
+                                <span>Entrenadora Personal</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card testimonial-card--featured reveal reveal-delay-1">
+                        <div class="testimonial-top">
+                            <div class="stars" aria-label="5 de 5 estrellas">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="verified-pill">✓ Compra Verificada • Pre-Workout</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            “El pre-entreno me da un enfoque brutal sin sentir ansiedad ni bajones después. La energía es limpia y constante. Literalmente siento la diferencia en cada sesión. Totalmente recomendado.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AM</div>
+                            <div>
+                                <strong>Andrés M., 29 años</strong>
+                                <span>Atleta de CrossFit</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card reveal reveal-delay-2">
+                        <div class="testimonial-top">
+                            <div class="stars" aria-label="5 de 5 estrellas">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="verified-pill">✓ Compra Verificada • Creatina</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            “La creatina me ayudó a mejorar mi fuerza en pocas semanas. He aumentado peso en mis levantamientos y mi rendimiento es mucho más estable. Además, el diseño del producto es increíble.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">VG</div>
+                            <div>
+                                <strong>Valentina G., 22 años</strong>
+                                <span>Fitness Lifestyle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card reveal reveal-delay-3">
+                        <div class="testimonial-top">
+                            <div class="stars" aria-label="5 de 5 estrellas">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span class="star-soft">★</span>
+                            </div>
+                            <span class="verified-pill">✓ Compra Verificada • Vitamins</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            “Las vitaminas complementaron perfecto mi alimentación. Me siento con más energía durante el día y menos fatigado después de entrenar. Es una marca que realmente transmite calidad.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ST</div>
+                            <div>
+                                <strong>Sebastián T., 31 años</strong>
+                                <span>Deportista Amateur</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES + CONTACTO -->
+        <section class="contacto-section" id="contacto">
+            <div class="container">
+                <!-- FAQ Rápido -->
+                <div class="faq-wrapper reveal">
+                    <div class="faq-intro">
+                        <span class="section-tag section-tag--dark">DUDAS FRECUENTES</span>
+                        <h2 class="section-title text-dark">RESPUESTAS <span class="text-accent-dark">CLARAS</span></h2>
+                        <p class="text-muted-dark">Todo lo que necesitas saber sobre cómo combinar tus suplementos, envíos y garantías.</p>
+                    </div>
+
+                    <div class="faq-list" id="faqList">
+                        <div class="faq-item active">
+                            <button type="button" class="faq-question" aria-expanded="true">
+                                <span>¿Puedo combinar la Proteína Whey con la Creatina Micronizada?</span>
+                                <span class="faq-icon">−</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>¡Sí! Es una de las combinaciones más efectivas y seguras. Puedes mezclar tus 5g de Creatina Micronizada directamente en tu batido post-entreno de Whey Protein sin alterar el sabor ni su absorción.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false">
+                                <span>¿Cuánto tardan los envíos y cuándo es gratis?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Despachamos en menos de 24 horas hábiles. En Bogotá recibes entre 24 y 48 horas, y a nivel nacional de 2 a 4 días hábiles. Todos los pedidos superiores a $200.000 COP tienen envío 100% gratuito.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" aria-expanded="false">
+                                <span>¿El Pre-Workout produce insomnio o taquicardia?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Nuestra fórmula equilibra estimulantes limpios con L-Citrulina y Beta-Alanina para evitar picos bruscos. Si entrenas después de las 7:00 p.m., recomendamos iniciar con medio scoop para evaluar tu tolerancia.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloque Principal de Contacto -->
+                <div class="contact-header reveal">
+                    <span class="section-tag section-tag--dark">ATENCIÓN PERSONALIZADA</span>
+                    <h2 class="section-title text-dark">CONTÁCTANOS</h2>
+                    <p class="section-desc text-muted-dark">¿Buscas asesoría para tu objetivo, ventas al por mayor para tu gimnasio o estado de tu pedido? Escríbenos.</p>
+                </div>
+
+                <div class="contact-grid reveal">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h3>Envíanos un mensaje directo</h3>
+
+                        <div class="form-row">
+                            <div class="field-group">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Ej. Mateo Gómez" required>
+                            </div>
+                            <div class="field-group">
+                                <label for="telefono">Teléfono / WhatsApp</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="Ej. 300 123 4567" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field-group">
+                                <label for="correo">Correo electrónico</label>
+                                <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                            </div>
+                            <div class="field-group">
+                                <label for="objetivo">Motivo de consulta</label>
+                                <select id="objetivo" name="objetivo">
+                                    <option value="Asesoría de suplementos">Asesoría de suplementos</option>
+                                    <option value="Pedido / Envío">Mi pedido o envío</option>
+                                    <option value="Distribución / Gimnasios">Mayoristas y Gimnasios</option>
+                                    <option value="Otro">Otro tema</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos tu objetivo deportivo o tu consulta..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <span>Enviar Mensaje</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <div class="location-card">
+                        <div class="map-frame">
+                            <img src="Images2/mapa.jpg" alt="Mapa punto oficial URRAN FUEL en Suba, Bogotá" class="map-img">
+                            <div class="map-pin" title="Punto Oficial URRAN FUEL">
+                                <span class="pin-ping"></span>
+                                <span class="pin-core"></span>
+                            </div>
+                            <div class="map-badge-overlay">
+                                <strong>📍 Punto Oficial URRAN FUEL</strong>
+                                <span>Zona Suba — Bogotá, Colombia</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-list">
+                            <div class="info-item">
+                                <span class="info-icon">🕒</span>
+                                <div>
+                                    <strong>Horario de Atención</strong>
+                                    <p>Lun a Sáb: 8:00 a.m. – 7:00 p.m.</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">💬</span>
+                                <div>
+                                    <strong>Asesoría Inmediata</strong>
+                                    <p>+57 315 800 4490 • contacto@urranfuel.co</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <img class="footer-logo" src="Images2/logo negro.png" alt="URRAN FUEL">
+                    <p>Nutrición deportiva inteligente para atletas que buscan superar sus propias marcas cada día.</p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Explorar</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#stack-builder">Arma tu Stack</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Comunidad</h4>
+                    <ul>
+                        <li><a href="#comunidad">Testimonios</a></li>
+                        <li><a href="#contacto">Preguntas Frecuentes</a></li>
+                        <li><a href="#contacto">Contacto & Punto Físico</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter-col">
+                    <h4>Únete al Club URRAN</h4>
+                    <p>Recibe rutinas y un cupón <strong>10% OFF</strong> (<span class="code-pill">URRAN10</span>) para tu primer pedido.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo para boletín">
+                        <button type="submit">Unirme</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#contacto" class="social-btn" aria-label="Facebook URRAN FUEL">
+                            <img src="Images2/facebook.png" alt="Facebook">
+                        </a>
+                        <a href="#contacto" class="social-btn" aria-label="Instagram URRAN FUEL">
+                            <img src="Images2/instagram.png" alt="Instagram">
+                        </a>
+                        <a href="#contacto" class="social-btn" aria-label="WhatsApp URRAN FUEL">
+                            <img src="Images2/whatsapp.png" alt="WhatsApp">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>URRAN FUEL</strong>. Todos los derechos reservados.</p>
+                <p>Suplementos dietarios de alto rendimiento • Hecho con pasión por el deporte.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE FICHA NUTRICIONAL / VISTA RÁPIDA -->
+    <div class="modal-backdrop" id="productModal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar ventana">✕</button>
+            <div class="modal-content-grid" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- DRAWER LATERAL DEL CARRITO -->
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+        <div class="cart-header">
+            <div>
+                <h3>Tu Stack <span class="text-accent">URRAN</span></h3>
+                <small id="cartSubtitle">0 productos seleccionados</small>
+            </div>
+            <button type="button" class="cart-close" id="cartClose" aria-label="Cerrar carrito">✕</button>
+        </div>
+
+        <div class="free-shipping-bar">
+            <p id="shippingMsg">Agrega <strong>$200.000</strong> para obtener <strong>Envío Gratis 🚀</strong></p>
+            <div class="shipping-track"><span id="shippingFill"></span></div>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="coupon-box">
+                <input type="text" id="couponInput" placeholder="Cupón (prueba URRAN10)">
+                <button type="button" id="applyCouponBtn">Aplicar</button>
+            </div>
+            <div class="cart-summary-rows">
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0</span>
+                </div>
+                <div class="summary-line summary-discount" id="discountRow" hidden>
+                    <span>Descuento aplicado</span>
+                    <span id="cartDiscount">-$0</span>
+                </div>
+                <div class="summary-line summary-total">
+                    <strong>Total Estimado</strong>
+                    <strong id="cartTotal">$0</strong>
+                </div>
+            </div>
+            <button type="button" class="btn btn-neon btn-full" id="checkoutBtn">
+                Finalizar Pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- CONTENEDOR DE NOTIFICACIONES TOAST -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
